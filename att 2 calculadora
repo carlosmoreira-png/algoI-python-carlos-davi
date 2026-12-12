@@ -1,0 +1,58 @@
+print("======Calculadora======")
+soma = "1"
+subtrair = "2"
+multiplicar = "3"
+dividir =  "4"
+potencia = "5"
+resto = "6"
+sair = "0"
+tentativas = 0
+q = 0
+
+
+print("somar= 1 / subtrair= 2 / multiplicar= 3 / dividir= 4 / potencia= 5 / resto= 6 / sair= 0")
+while tentativas == 0:
+    opcao =  float(input("Opção:"))
+
+    if opcao == 0:
+        break
+
+    primeiro_numero = float(input("Primero-número:"))
+    segundo_numero = float(input("Segundo-número:"))
+
+    if opcao == 1:
+        soma = primeiro_numero + segundo_numero
+        print( f"Resultado {soma}")
+        print("somar= 1 / subtrair= 2 / multiplicar= 3 / dividir= 4 / potencia= 5 / resto= 6 / sair= 0")
+        q +=1
+    elif opcao == 2:
+        subtrair = primeiro_numero - segundo_numero
+        print( primeiro_numero,"-",segundo_numero,"=", subtrair )
+        print("somar= 1 / subtrair= 2 / multiplicar= 3 / dividir= 4 / potencia= 5 / resto= 6 / sair= 0")
+        q +=1
+    elif opcao == 3:
+        multiplicar = primeiro_numero * segundo_numero
+        print(primeiro_numero,"*", segundo_numero,"=", multiplicar)
+        print("somar= 1 / subtrair= 2 / multiplicar= 3 / dividir= 4 / potencia= 5 / resto= 6 / sair= 0")
+        q +=1
+    elif opcao == 4:
+        while segundo_numero == 0:
+            print(" não pode  dividir por 0")
+            segundo_numero = float(input("Segundo-número:"))
+            
+        dividir =  primeiro_numero / segundo_numero 
+        print(primeiro_numero,"Divido", segundo_numero,"=",dividir)
+        print("somar= 1 / subtrair= 2 / multiplicar= 3 / dividir= 4 / potencia= 5 / resto= 6 / sair= 0")
+            
+        q +=1
+    elif opcao == 5:
+        potencia = primeiro_numero ** segundo_numero
+        print(primeiro_numero,"Elevado",segundo_numero,"=", potencia)
+        print("somar= 1 / subtrair= 2 / multiplicar= 3 / dividir= 4 / potencia= 5 / resto= 6 / sair= 0")
+        q +=1
+    elif opcao == 6:
+        resto = primeiro_numero % segundo_numero
+        print( primeiro_numero,"Resto",segundo_numero,"=", resto)
+        print("somar= 1 / subtrair= 2 / multiplicar= 3 / dividir= 4 / potencia= 5 / resto= 6 / sair= 0")
+        q +=1
+print(f"quantidade de contas realizadas : {q}"
